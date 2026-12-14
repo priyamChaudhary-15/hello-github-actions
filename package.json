@@ -1,0 +1,10 @@
+{
+  "name": "hello-versioned-service",
+  "version": "1.0.0",
+  "description": "A versioned Node.js microservice",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
